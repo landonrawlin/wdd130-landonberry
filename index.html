@@ -4,18 +4,17 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Rexburg Restaurants</title>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+        <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
     <header class="site-header">
         <a class="brand" href="index.html">
             <img class="logo" src="images/rexburg-restaurants-logo.png" alt="Rexburg Restaurants logo">
-            <span>Rexburg Restaurants</span>
         </a>
-        <nav aria-label="Main navigation">
+        <nav class="main-navigation">
             <a href="index.html">Home</a>
             <a href="list.html">Local</a>
         </nav>
@@ -26,39 +25,52 @@
             <img src="images/rexburg-city.jpg" alt="Aerial view of Rexburg at sunset">
             <h1>REXBURG</h1>
         </section>
-
-        <section class="restaurant-category category-section">
-            <img src="images/restaurant-interior.jpg" alt="Warm and welcoming restaurant interior">
-            <div class="category-copy">
-            <h2>Local Restaurants</h2>
-            <p>This Website contains a small curated list of the 5 highest rated sit down restaurants in the city of Rexburg.</p>
-            </div>
-        </section>
-
-        <section class="restaurant-category category-section category-section--reverse">
-            <img src="images/burger.jpg" alt="Cheeseburger with fries">
-            <div class="category-copy">
-            <h2>Fast-Food Restaurants</h2>
-            <p>This website also contains a small curated list of the top 5 highest rated fast-food restaurants in the city of Rexburg.</p>
-            </div>
-        </section>
-
-        <section class="site-introduction">
-            <p>This website gives everyone an easy-to-use and simple way to find the best places to eat in Rexburg. Whether you are looking for quick fast-food or a sit-down experience, our website provides a list of the top options so you can find what you are looking for.</p>
-        </section>
+            <section class="category-section">
+                <img src="images/restaurant-interior.jpg" alt="Warm and welcoming restaurant interior">
+                <div class="category-copy">
+                    <h2>Local Restaurants</h2>
+                    <p>This Website contains a small curated list of the 5 highest rated sit down restaurants in the city of Rexburg.</p>
+                </div>
+            </section>
+            
+            <section class="category-section">
+                <img src="images/burger.jpg" alt="Cheeseburger with fries">
+                <div class="category-copy">
+                    <h2>Fast-Food Restaurants</h2>
+                    <p>This website also contains a small curated list of the top 5 highest rated fast-food restaurants in the city of Rexburg.</p>
+                </div>
+            </section>
+            
+            <section class="short-description">
+                <p>This website gives everyone an easy-to-use and simple way to find the best places to eat in Rexburg. Whether you are looking for quick fast-food or a sit-down experience, our website provides a list of the top options so you can find what you are looking for.</p>
+            </section>
     </main>
 
     <footer class="site-footer">
         <a class="brand" href="index.html">
             <img class="logo" src="images/rexburg-restaurants-logo.png" alt="Rexburg Restaurants logo">
-            <span>Rexburg Restaurants</span>
         </a>
-        <div class="footer-links">
-            <a href="index.html">Home</a>
-            <a href="list.html">Local</a>
-            <a href="mailto:contact@example.com">Contact Us</a>
+        
+        <a href="index.html">Home</a>
+        <a href="list.html">Local</a>
+        <a href="mailto:contact@example.com">Contact Us</a>
+
+        <div class="footer-right">
+            <p>&copy; 2026 Landon Berry</p>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                
+                <a href="https://x.com" aria-label="Twitter">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                
+                <a href="https://www.facebook.com/" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>    
+            </div>  
         </div>
-        <p>&copy; 2026 Landon Berry</p>
     </footer>
     </body>
 </html>
