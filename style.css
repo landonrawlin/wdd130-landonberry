@@ -118,6 +118,49 @@ header a:hover, footer a:hover {
   color: #E71D36;
 } 
 
+/* List Page */
+.list-page {
+  color: white;
+}
+
+#list-title {
+  margin: 50px;
+  margin-bottom: 125px;
+  display: grid;
+  justify-content: center;
+}
+#list-title h1 {
+  margin: 50px 0 10px 0;
+  font-family: Lora;
+  font-size: 4.5em;
+  text-align: center;
+}
+#list-title p {
+  font-family: Lora;
+  font-size: 1.3em;
+  text-align: center;
+  margin: 10px 400px;
+}
+
+.list-item {
+  margin: 50px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-content: center;
+}
+.list-item img {
+  object-fit: cover;
+  width: 500px;
+  height: 300px;
+  margin: 0 auto;
+  border-radius: 25px;
+}
+.list-item p {
+  font-family: Raleway;
+  font-size: 1.8em;
+  margin: 0 50px
+}
+
 /* Keep the layout readable on phones. */
 @media screen and (max-width: 600px) {
   header {
